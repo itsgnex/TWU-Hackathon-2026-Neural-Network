@@ -14,8 +14,7 @@ class ChessUI:
         
         # --- DYNAMIC FONT SIZING ---
         sq_size = settings.SQ_SIZE
-        
-        self.piece_font = pygame.font.SysFont("segoe ui symbol", int(sq_size * 0.85))
+        self.piece_font = pygame.font.SysFont("segoeuisymbol,arialunicodems,menlo,applesymbols,dejavusans", int(sq_size * 0.85))
         self.timer_font = pygame.font.SysFont("consolas", int(sq_size * 0.45), bold=True)
         self.header_font = pygame.font.SysFont("arial", int(sq_size * 0.35), bold=True)
         self.ui_font = pygame.font.SysFont("arial", int(sq_size * 0.25))
